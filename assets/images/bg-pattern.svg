@@ -1,0 +1,82 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="cream-pattern" x="0" y="0" width="400" height="400" patternUnits="userSpaceOnUse">
+      <!-- Base cream color -->
+      <rect width="400" height="400" fill="#F5F1E8"/>
+      
+      <!-- Subtle palm leaf motif - top left -->
+      <g opacity="0.08" transform="translate(80, 60)">
+        <!-- Central stem -->
+        <path d="M 0 0 Q 5 40 0 80" stroke="#8B6F47" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <!-- Leaf fronds left side -->
+        <path d="M 0 15 Q -20 15 -25 25" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 0 30 Q -22 28 -28 38" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 0 45 Q -20 42 -26 52" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 0 60 Q -18 55 -23 66" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <!-- Leaf fronds right side -->
+        <path d="M 0 20 Q 20 18 26 28" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 0 35 Q 22 32 29 42" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 0 50 Q 20 45 27 56" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 0 65 Q 18 58 24 68" stroke="#8B6F47" stroke-width="1" fill="none" stroke-linecap="round"/>
+      </g>
+      
+      <!-- Subtle palm leaf motif - center right -->
+      <g opacity="0.06" transform="translate(300, 150) rotate(45)">
+        <!-- Central stem -->
+        <path d="M 0 0 Q 3 35 0 70" stroke="#D4A574" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        <!-- Leaf fronds left side -->
+        <path d="M 0 12 Q -15 12 -18 20" stroke="#D4A574" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        <path d="M 0 25 Q -16 22 -20 30" stroke="#D4A574" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        <path d="M 0 38 Q -15 33 -19 43" stroke="#D4A574" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        <!-- Leaf fronds right side -->
+        <path d="M 0 15 Q 15 13 19 22" stroke="#D4A574" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        <path d="M 0 28 Q 16 24 21 33" stroke="#D4A574" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        <path d="M 0 41 Q 15 35 20 45" stroke="#D4A574" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+      </g>
+      
+      <!-- Subtle coconut motif - bottom right -->
+      <g opacity="0.07" transform="translate(320, 320)">
+        <!-- Coconut husk outline (subtle arc) -->
+        <circle cx="0" cy="0" r="18" fill="none" stroke="#8B6F47" stroke-width="1" opacity="0.6"/>
+        <!-- Internal segments (very subtle) -->
+        <path d="M -8 -12 Q 0 -8 8 -12" stroke="#8B6F47" stroke-width="0.6" fill="none" opacity="0.4" stroke-linecap="round"/>
+        <path d="M -10 0 Q 0 4 10 0" stroke="#8B6F47" stroke-width="0.6" fill="none" opacity="0.4" stroke-linecap="round"/>
+        <path d="M -8 12 Q 0 8 8 12" stroke="#8B6F47" stroke-width="0.6" fill="none" opacity="0.4" stroke-linecap="round"/>
+        <!-- Stem -->
+        <line x1="0" y1="-18" x2="0" y2="-28" stroke="#8B6F47" stroke-width="1" opacity="0.5" stroke-linecap="round"/>
+      </g>
+      
+      <!-- Subtle coconut motif - top right -->
+      <g opacity="0.05" transform="translate(350, 80)">
+        <!-- Coconut husk outline -->
+        <circle cx="0" cy="0" r="15" fill="none" stroke="#D4A574" stroke-width="0.9" opacity="0.5"/>
+        <!-- Stem -->
+        <line x1="0" y1="-15" x2="0" y2="-22" stroke="#D4A574" stroke-width="0.8" opacity="0.4" stroke-linecap="round"/>
+      </g>
+      
+      <!-- Subtle decorative lines (organic waves) -->
+      <g opacity="0.04" stroke="#8B6F47" stroke-width="0.8" fill="none" stroke-linecap="round">
+        <!-- Horizontal wave left side -->
+        <path d="M 20 200 Q 50 195 80 200 T 140 200" opacity="0.6"/>
+        <!-- Horizontal wave right side -->
+        <path d="M 280 100 Q 310 95 340 100 T 400 100" opacity="0.5"/>
+      </g>
+      
+      <!-- Subtle palm leaf motif - bottom left -->
+      <g opacity="0.06" transform="translate(60, 300) rotate(-25)">
+        <!-- Central stem -->
+        <path d="M 0 0 Q 4 30 0 60" stroke="#D4A574" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <!-- Leaf fronds -->
+        <path d="M 0 10 Q -12 10 -15 16" stroke="#D4A574" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+        <path d="M 0 20 Q -13 18 -17 24" stroke="#D4A574" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+        <path d="M 0 30 Q -12 25 -16 32" stroke="#D4A574" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+        <path d="M 0 12 Q 12 11 16 17" stroke="#D4A574" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+        <path d="M 0 22 Q 13 19 18 25" stroke="#D4A574" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+        <path d="M 0 32 Q 12 26 17 33" stroke="#D4A574" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+      </g>
+    </pattern>
+  </defs>
+  
+  <!-- Apply pattern -->
+  <rect width="400" height="400" fill="url(#cream-pattern)"/>
+</svg>

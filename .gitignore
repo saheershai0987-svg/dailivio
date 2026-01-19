@@ -1,0 +1,136 @@
+# Dailivio Website - Git Ignore
+# Files and folders to exclude from version control
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+.atom/
+.code-workspace
+
+# Node.js (if using npm/node build tools)
+node_modules/
+package-lock.json
+npm-debug.log
+npm-error.log
+yarn.lock
+yarn-error.log
+
+# Build & Distribution
+dist/
+build/
+.cache/
+.parcel-cache
+.next/
+out/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Backup Files
+*.bak
+*.backup
+*~
+.tmp/
+
+# macOS specific
+.AppleDouble
+.LSOverride
+.TemporaryItems
+
+# Windows specific
+$RECYCLE.BIN/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Analytics & Tracking (sensitive)
+analytics_backup/
+tracking_data/
+
+# Database Files (if using any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Testing
+coverage/
+.nyc_output/
+
+# Dependencies (Python if using any scripts)
+*.pyc
+__pycache__/
+venv/
+.venv/
+
+# Local development
+localhost/
+dev-notes.txt
+local-config.js
+
+# Compiled Files
+*.min.js
+*.min.css
+
+# Config Files (sensitive)
+.env*.local
+secrets.json
+apikeys.json
+
+# OS Files
+*.exe
+*.app
+*.dll
+
+# If using tools
+.tool-versions
+.nvmrc
+
+# IDE cache
+.eslintcache
+.stylelintcache
+
+# Production builds
+*.production.js
+*.production.css
+
+# Webpack specific (if added later)
+webpack-stats.json
+
+# NPM specific (if added later)
+.npm/
+.eslintignore
+
+# Custom project specific
+.project-notes/
+internal-docs/
+client-feedback/
